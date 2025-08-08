@@ -1,0 +1,24 @@
+{
+  "name": "update-image-metadata-from-filename",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/farhanfarizan/update-image-metadata-from-filename.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/farhanfarizan/update-image-metadata-from-filename/issues"
+  },
+  "homepage": "https://github.com/farhanfarizan/update-image-metadata-from-filename#readme",
+  "dependencies": {
+    "exiftool": "^0.0.3"
+  }
+}
